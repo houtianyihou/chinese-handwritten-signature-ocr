@@ -11,7 +11,7 @@
 在 PC 项目目录运行 `.venv/bin/python demo_server.py --checkpoint best_v3 --port 8765`，通过 SSH 转发本地同一端口访问页面。上传一张图后可依次选择 Greedy Search、Beam Search、Best-of-N。后两种方法展示综合得分最高的三条文本，Best-of-N 还可切换候选池大小。候选得分用于同一幅图、同一算法内排序。
 
 ```bash
-bash demo/record_on_pc.sh --checkpoint best_v3 --source personal --mode signature \
+bash web/record_on_pc.sh --checkpoint best_v3 --source personal --mode signature \
   --decode all --num-candidates 16 --image /实际路径/本人签名.png --output 本人签名三种解码.mp4
 ```
 
@@ -27,7 +27,7 @@ bash demo/record_on_pc.sh --checkpoint best_v3 --source personal --mode signatur
 在 Mac 本项目根目录运行下列命令。将两个路径换为实际文件名。需要可用的 `ssh PC`、Chrome 或 Chromium、Node.js 20+ 和 FFmpeg。
 
 ```bash
-bash demo/record_on_pc.sh --checkpoint best \
+bash web/record_on_pc.sh --checkpoint best \
   --source personal \
   --image '/实际路径/本人手写签名.png' \
   --output '学号姓名中文手写签名识别.mp4'
@@ -54,7 +54,7 @@ ssh -t -o ExitOnForwardFailure=yes -L 127.0.0.1:8765:127.0.0.1:8765 PC \
 
 ```bash
 scp PC:project/dl/final/data/processed/images/2.0/013/013-P19-12.png HWDB2.0_013-P19-12.png
-bash demo/record_on_pc.sh --checkpoint artifacts/hwdb12_mix/model.pt \
+bash web/record_on_pc.sh --checkpoint artifacts/hwdb12_mix/model.pt \
   --source public --image HWDB2.0_013-P19-12.png --reference 得到反映 \
   --output 公开样本演示.mp4 --metadata 公开样本记录.json
 ```
