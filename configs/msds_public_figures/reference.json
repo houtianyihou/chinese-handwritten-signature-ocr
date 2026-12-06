@@ -1,0 +1,28 @@
+{
+  "destination_task": "Chinese signature text recognition",
+  "reference_frozen_before_predictions": true,
+  "figures": [
+    {
+      "figure": "main-page5-fig3",
+      "reference_kind": "visual_consensus",
+      "row_texts": ["张鹏"],
+      "columns": ["session1_genuine", "session1_forgery", "session2_genuine", "session2_forgery"],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2022/file/eca896a8cf6363c9573a701c8c5c9cc5-Paper-Datasets_and_Benchmarks.pdf#page=5"
+    },
+    {
+      "figure": "supp-page4-fig3",
+      "reference_kind": "visual_consensus",
+      "row_texts": ["杨一", "卓纪", "阿克布"],
+      "columns": ["session1_genuine", "session1_forgery", "session2_genuine", "session2_forgery"],
+      "note": "Three independent visual readings agreed before predictions were disclosed. The cursive middle and bottom rows retain transcription uncertainty.",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2022/file/eca896a8cf6363c9573a701c8c5c9cc5-Supplemental-Datasets_and_Benchmarks.pdf#page=4"
+    },
+    {
+      "figure": "repository-gui",
+      "reference_kind": "printed_writer_name_genuine_signature_stage",
+      "row_texts": ["柳莎"],
+      "columns": ["gui_genuine"],
+      "source": "https://raw.githubusercontent.com/HCIILAB/MSDS/9b938ed2d2994f7a826277e1477ea0aca419e426/images/gui.png"
+    }
+  ]
+}

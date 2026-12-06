@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <link rel="stylesheet" href="/style.css">
+  <title>中文手写签名识别</title>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand"><span class="mark" aria-hidden="true">墨</span><span>手写识别实验</span></div>
+      <div class="model-controls"><label id="algoLabel" hidden>解码算法 <select id="ocrAlgorithm" aria-label="解码算法"></select></label>
+        <label id="poolLabel" hidden>候选数 <select id="ocrPool" aria-label="候选数"><option>8</option><option selected>16</option><option>32</option></select></label>
+        <label id="modeLabel" hidden>解码模式 <select id="ocrMode" aria-label="解码模式"></select></label><div class="device" id="device" role="status">正在连接模型</div></div>
+    </header>
+    <h1>中文手写签名识别</h1>
+    <p class="intro">上传单行手写图像，或在画板上写下姓名。</p>
+    <div class="panels">
+      <section aria-label="手写输入">
+        <div class="panel-head">
+          <h2>手写输入</h2>
+          <div class="tabs" aria-label="输入方式">
+            <button id="uploadTab" aria-pressed="true">上传图片</button>
+            <button id="drawTab" aria-pressed="false">在线手写</button>
+          </div>
+        </div>
+        <div class="paper" id="paper">
+          <label class="empty" id="empty" for="file">
+            <span class="plus" aria-hidden="true">＋</span>
+            <strong>选择手写图片</strong>
+            <small>PNG、JPG、WebP 或 BMP · 最大 8 MiB</small>
+          </label>
+          <img id="preview" hidden alt="待识别的手写图像">
+          <canvas id="ink" width="1200" height="360" hidden aria-label="手写签名画板"></canvas>
+          <div class="draw-hint" id="drawHint" hidden>在此处书写</div>
+        </div>
+        <div class="meta">
+          <span id="sourceName">尚未选择图片</span>
+          <label for="file" id="replace" class="minor" hidden>更换图片</label>
+          <button id="clear" class="minor" hidden>清空画板</button>
+        </div>
+        <input type="file" id="file" accept="image/png,image/jpeg,image/webp,image/bmp">
+        <button id="recognize" class="primary" disabled>识别文字<span aria-hidden="true">→</span></button>
+        <div id="error" role="alert" hidden></div>
+      </section>
+      <section class="out" aria-label="模型输出">
+        <div class="panel-head"><h2>识别结果</h2><span id="state">等待输入</span></div>
+        <div class="output" aria-live="polite">
+          <span class="out-label">模型预测</span>
+          <p id="prediction" class="waiting">等待识别</p>
+          <div id="reference" hidden><span>样本标注</span><strong id="referenceText"></strong></div>
+        </div>
+        <details id="candidatePanel" hidden open><summary>候选文本与综合得分</summary><ol id="candidateList"></ol></details>
+        <details id="tracePanel" hidden open><summary>渐进组合轨迹</summary><ol id="traceList"></ol></details>
+        <div class="timing"><span>推理耗时</span><strong id="elapsed">—</strong></div>
+      </section>
+    </div>
+    <footer><span id="origin">Transformer · 中文手写文本识别</span><span>图像仅用于本次推理</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

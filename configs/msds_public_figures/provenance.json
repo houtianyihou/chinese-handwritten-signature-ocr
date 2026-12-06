@@ -1,0 +1,480 @@
+{
+  "sources": {
+    "supplement_fig3": {
+      "url": "https://papers.nips.cc/paper_files/paper/2022/file/eca896a8cf6363c9573a701c8c5c9cc5-Supplemental-Datasets_and_Benchmarks.pdf",
+      "file": "supplement.pdf",
+      "page": 4,
+      "object": 130,
+      "preview_width": 1100,
+      "source_sha256": "b9ed5c9324108229e898fd876b02723f97bae48f5cf0776edb196f51e7062c7d",
+      "original_jpeg_sha256": "b7d1e5b4cc9c5ca55468102031d0c84e0dd6b61f0a6cdb8be134da4f0cee2022",
+      "source_raster_dimensions": [
+        6191,
+        2616
+      ]
+    },
+    "paper_fig3": {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/eca896a8cf6363c9573a701c8c5c9cc5-Paper-Datasets_and_Benchmarks.pdf",
+      "file": "paper.pdf",
+      "page": 5,
+      "object": 251,
+      "preview_width": 1000,
+      "source_sha256": "47b868e65ec97d145ef54b65e3cff17ca86697023488ff21b3b3f7df7d6007a8",
+      "original_jpeg_sha256": "8f60a4a545e1a269ab2903b2b8a0807b0febabff5fdaf01a95d61e5091c2e065",
+      "source_raster_dimensions": [
+        5093,
+        1799
+      ]
+    },
+    "gui": {
+      "url": "https://raw.githubusercontent.com/HCIILAB/MSDS/main/images/gui.png",
+      "file": "gui.png",
+      "source_sha256": "ea5afdaa4d18a4cff54c0fe7ac26eb3da2207a994d5816c56eb92257d0bd9dfb",
+      "source_raster_dimensions": [
+        5604,
+        1693
+      ]
+    }
+  },
+  "selection": "Complete offline signature panels only: paper Figure 3 top row, supplement Figure 3 all three rows, and separate GUI pen-only white-canvas rectangle. Excludes online trajectories, UI printed text, digit string rows, annotations and frames. Pixel-space half-open bounds, zero-based, x-right y-down. No thresholding or rescaling before the existing infer.py; ink_xyxy is a diagnostic only.",
+  "records": [
+    {
+      "id": "supplement_fig3_row1_session1_genuine",
+      "source": "supplement_fig3",
+      "row": 1,
+      "session": 1,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        45,
+        45,
+        1514,
+        777
+      ],
+      "crop_size": [
+        1469,
+        732
+      ],
+      "ink_xyxy": [
+        312,
+        76,
+        1087,
+        691
+      ],
+      "raw_rgb_sha256": "f161ca174e1baf5884663355051e44d4c99d79193a7596cc22fb76cf03895557",
+      "png_sha256": "01aec6091f600d0af2d3dabd68cf3df4374fd8e4e8a84d0e29b566972ff349cc"
+    },
+    {
+      "id": "supplement_fig3_row1_session1_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 1,
+      "session": 1,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        1525,
+        45,
+        2994,
+        777
+      ],
+      "crop_size": [
+        1469,
+        732
+      ],
+      "ink_xyxy": [
+        151,
+        129,
+        1198,
+        654
+      ],
+      "raw_rgb_sha256": "01926b99fbfb302032a3c5bf55f56dd69a336e20f07e83c53aec96db7c43c846",
+      "png_sha256": "d43588e03d773fe110bcfbd974a16dca02bc310e7bedf637310d9408869fb3ea"
+    },
+    {
+      "id": "supplement_fig3_row1_session2_genuine",
+      "source": "supplement_fig3",
+      "row": 1,
+      "session": 2,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        3191,
+        45,
+        4677,
+        777
+      ],
+      "crop_size": [
+        1486,
+        732
+      ],
+      "ink_xyxy": [
+        393,
+        88,
+        1244,
+        714
+      ],
+      "raw_rgb_sha256": "db145777c47658c5f113c7870cdd4c4407ccd71b9c992c579f4eb21110f8d66e",
+      "png_sha256": "73f7c2c386cf81ac7cf647d5e0b90e3c151031fafe029f3a977521f4fb1c97f2"
+    },
+    {
+      "id": "supplement_fig3_row1_session2_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 1,
+      "session": 2,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        4688,
+        45,
+        6146,
+        777
+      ],
+      "crop_size": [
+        1458,
+        732
+      ],
+      "ink_xyxy": [
+        244,
+        83,
+        1164,
+        685
+      ],
+      "raw_rgb_sha256": "0ac2e560c59817cc8b5f96841181d724fb0f11ad5fb9b12a762e4eed914b1af9",
+      "png_sha256": "ff1088f7953ea9b9d660a27694f123bc492d4741b7a570354df5d44d32b08c63"
+    },
+    {
+      "id": "supplement_fig3_row2_session1_genuine",
+      "source": "supplement_fig3",
+      "row": 2,
+      "session": 1,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        45,
+        782,
+        1514,
+        1463
+      ],
+      "crop_size": [
+        1469,
+        681
+      ],
+      "ink_xyxy": [
+        315,
+        26,
+        1163,
+        621
+      ],
+      "raw_rgb_sha256": "efaadd7df17a2d6e8f014e3762c1305f259c531521ab29f29ecd7ad64ef5b26b",
+      "png_sha256": "dcff729f35460714bee61802eeb714fdfa49b0bf8669ee3146589d8ac8fc49be"
+    },
+    {
+      "id": "supplement_fig3_row2_session1_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 2,
+      "session": 1,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        1525,
+        782,
+        2994,
+        1463
+      ],
+      "crop_size": [
+        1469,
+        681
+      ],
+      "ink_xyxy": [
+        233,
+        29,
+        1205,
+        624
+      ],
+      "raw_rgb_sha256": "0fcf869d5a29a9514b54e1cea1f0544b7403e5d8dd20803e2a7a296a58b72391",
+      "png_sha256": "d82db69ced88b847d39640af5ae8c6e35faa7060585f8f325956e07a2bc42a54"
+    },
+    {
+      "id": "supplement_fig3_row2_session2_genuine",
+      "source": "supplement_fig3",
+      "row": 2,
+      "session": 2,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        3191,
+        782,
+        4677,
+        1463
+      ],
+      "crop_size": [
+        1486,
+        681
+      ],
+      "ink_xyxy": [
+        399,
+        91,
+        1269,
+        669
+      ],
+      "raw_rgb_sha256": "336034b56531e8b66b97c099ef7ed35960ceb61451dbf7eac15e901d02169fae",
+      "png_sha256": "a39344362d1f28e55117f687fd08ee0c553af72f235cb681e71568489c33e4a1"
+    },
+    {
+      "id": "supplement_fig3_row2_session2_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 2,
+      "session": 2,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        4688,
+        782,
+        6146,
+        1463
+      ],
+      "crop_size": [
+        1458,
+        681
+      ],
+      "ink_xyxy": [
+        318,
+        80,
+        1199,
+        658
+      ],
+      "raw_rgb_sha256": "e56ac9b1004e5a00d8ebb1dbeb1490b70f8a17ff6e0eedd58cb101df581a6d5b",
+      "png_sha256": "a5c7c26c163c6670a46318aaa0772c16e13dbe1aab59927b02a0c0ae007b00d7"
+    },
+    {
+      "id": "supplement_fig3_row3_session1_genuine",
+      "source": "supplement_fig3",
+      "row": 3,
+      "session": 1,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        45,
+        1469,
+        1514,
+        2139
+      ],
+      "crop_size": [
+        1469,
+        670
+      ],
+      "ink_xyxy": [
+        29,
+        85,
+        1373,
+        595
+      ],
+      "raw_rgb_sha256": "629d4b9035c834d8fd1d492d2407445ea9a98998418297ca0c69763c8a4f0a62",
+      "png_sha256": "6b0f041afc8a7560fede22d7faa2898155ad4aee6ee3a9282cbdd635005c4ee4"
+    },
+    {
+      "id": "supplement_fig3_row3_session1_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 3,
+      "session": 1,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        1525,
+        1469,
+        2994,
+        2139
+      ],
+      "crop_size": [
+        1469,
+        670
+      ],
+      "ink_xyxy": [
+        160,
+        22,
+        1397,
+        657
+      ],
+      "raw_rgb_sha256": "38f7556164b3164e3093fb781acfb9274120c43c86c13d7deb9c3a5f36293d18",
+      "png_sha256": "33c0615d96db19ec8c04e95fdcbf34f2c4ab00ce808edcd2f4aaf699c5da2e24"
+    },
+    {
+      "id": "supplement_fig3_row3_session2_genuine",
+      "source": "supplement_fig3",
+      "row": 3,
+      "session": 2,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        3191,
+        1469,
+        4677,
+        2139
+      ],
+      "crop_size": [
+        1486,
+        670
+      ],
+      "ink_xyxy": [
+        82,
+        86,
+        1414,
+        632
+      ],
+      "raw_rgb_sha256": "dc7eae11195cb84414bc8179034c5021025a3f169eb6b9c0d4e0e211fad136dc",
+      "png_sha256": "af75dd4fe93c103c5515d657acd4f0fd0aea9fb0f832f192f9a3c4e2f90ae311"
+    },
+    {
+      "id": "supplement_fig3_row3_session2_skilled_forgery",
+      "source": "supplement_fig3",
+      "row": 3,
+      "session": 2,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        4688,
+        1469,
+        6146,
+        2139
+      ],
+      "crop_size": [
+        1458,
+        670
+      ],
+      "ink_xyxy": [
+        101,
+        136,
+        1367,
+        642
+      ],
+      "raw_rgb_sha256": "7aa6d850a2932d93df86de16de73bb060a9f33156228d2b8dce19fef107eb072",
+      "png_sha256": "9538bf8b74f96348c28281a71bf335024df2175e923adb1033b88bd27d0ddeb5"
+    },
+    {
+      "id": "paper_fig3_row1_session1_genuine",
+      "source": "paper_fig3",
+      "row": 1,
+      "session": 1,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        214,
+        36,
+        1253,
+        581
+      ],
+      "crop_size": [
+        1039,
+        545
+      ],
+      "ink_xyxy": [
+        114,
+        41,
+        872,
+        499
+      ],
+      "raw_rgb_sha256": "bbdefea141bd2cf0d20101af18c9d18d6f2531727e61e18e91e3aec36df53e64",
+      "png_sha256": "41ef411a5c19c64cbb6a271c203a928f87ee85a8204f7f4812699ca4cb79a2be"
+    },
+    {
+      "id": "paper_fig3_row1_session1_skilled_forgery",
+      "source": "paper_fig3",
+      "row": 1,
+      "session": 1,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        1268,
+        36,
+        2297,
+        581
+      ],
+      "crop_size": [
+        1029,
+        545
+      ],
+      "ink_xyxy": [
+        197,
+        72,
+        970,
+        479
+      ],
+      "raw_rgb_sha256": "3c04a06dcc090970ab0d52bd1155ce39ad095c4af70ca134f060be68728436eb",
+      "png_sha256": "45a92e8065885a9d3eea5efb53c4adaeb88349c819df52f81d4babc654468f68"
+    },
+    {
+      "id": "paper_fig3_row1_session2_genuine",
+      "source": "paper_fig3",
+      "row": 1,
+      "session": 2,
+      "kind": "genuine",
+      "bbox_xyxy": [
+        2842,
+        36,
+        3896,
+        581
+      ],
+      "crop_size": [
+        1054,
+        545
+      ],
+      "ink_xyxy": [
+        25,
+        45,
+        835,
+        499
+      ],
+      "raw_rgb_sha256": "48d58cef22c8df3bb2473e466c84bc538d11bcae7eb1b23e28fe6d25de14de13",
+      "png_sha256": "06c22d0d8c0d5b61335e10b90176ff0b8e75b51d341c32338dfe86f216e5826f"
+    },
+    {
+      "id": "paper_fig3_row1_session2_skilled_forgery",
+      "source": "paper_fig3",
+      "row": 1,
+      "session": 2,
+      "kind": "skilled_forgery",
+      "bbox_xyxy": [
+        3911,
+        36,
+        4930,
+        581
+      ],
+      "crop_size": [
+        1019,
+        545
+      ],
+      "ink_xyxy": [
+        123,
+        63,
+        934,
+        451
+      ],
+      "raw_rgb_sha256": "4fbe85a0c50e0fe672f83064b604dc3fa78747bdbaf081debcdcc86d7492647f",
+      "png_sha256": "d4fbcfeaffa019b74179709c7541f7272abc76b5feb2bd62387a6667f4a98156"
+    },
+    {
+      "id": "gui_signature",
+      "source": "gui",
+      "row": null,
+      "session": null,
+      "kind": null,
+      "bbox_xyxy": [
+        865,
+        595,
+        1750,
+        1215
+      ],
+      "crop_size": [
+        885,
+        620
+      ],
+      "ink_xyxy": [
+        48,
+        49,
+        827,
+        571
+      ],
+      "raw_rgb_sha256": "8916efffacaaa63213a3fde9e6cb563cf50072130d7218db7205e499019426e9",
+      "png_sha256": "c725bbb1ed5485fe2e56fe433f0dc2d744691e8fb119ab8a287d5731bc352aa4"
+    }
+  ],
+  "reference_file_sha256_locked_before_readout": "77af04bfd8281c1e6f431795d6f8343a9f9a9fe6f8bafcd81f5a6f9825ca2799",
+  "checkpoint_sha256": "740d17923733b8cc4ae59b7641498bd229a6b90bc8e0266e7de85b72bef8429c",
+  "recognizer_source_sha256": "958875e16ef0457dc4c21ad41842d031f40f4dfd1aab7b683c20cef77b7c5a0f",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.24.1",
+  "python": "3.12.15",
+  "Pillow": "12.3.0",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "source_crop_count": 17,
+  "distinct_raw_crop_hashes": 17,
+  "distinct_ink_normalized_hashes": 17,
+  "deduplication": "No exact repeat in raw crop RGB or in thresholded 128x64 foreground-bbox normalized raster. Separate visual comparison of the panels showed distinct depicted names between the main and supplementary figures. No subject IDs inferred."
+}
